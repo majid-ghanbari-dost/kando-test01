@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Kandoo Logo — Brown, Black &amp; Gold</title>
+  <desc id="desc">Rounded hexagon ring in brown gradient with a glossy cream cut on the right, two black gradient diamonds, and a fading golden halftone pattern in the center.</desc>
+  <defs>
+    <linearGradient id="hexBase" gradientUnits="userSpaceOnUse" x1="72.48" y1="384.69" x2="425.97" y2="108.21">
+      <stop offset="0" stop-color="#4A2410"/>
+      <stop offset="0.115" stop-color="#623214"/>
+      <stop offset="0.45" stop-color="#8B4A1C"/>
+      <stop offset="0.76" stop-color="#A86C36"/>
+      <stop offset="1" stop-color="#C98F54"/>
+    </linearGradient>
+    <linearGradient id="hexGloss" gradientUnits="userSpaceOnUse" x1="432.33" y1="206.34" x2="439.21" y2="312.23">
+      <stop offset="0" stop-color="#F1DFC8" stop-opacity="0.902"/>
+      <stop offset="0.5" stop-color="#F1DFC8" stop-opacity="0.433"/>
+      <stop offset="1" stop-color="#F1DFC8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="hexRingClip">
+      <path d="M 219.60 36.49 A 69.85 69.85 0 0 1 289.02 36.49 L 428.23 116.21 A 66.35 66.35 0 0 1 461.61 173.79 L 461.61 332.41 A 69.59 69.59 0 0 1 426.60 392.79 L 283.04 475.01 A 57.80 57.80 0 0 1 225.59 475.01 L 86.43 395.32 A 78.34 78.34 0 0 1 47.01 327.33 L 47.01 177.88 A 73.41 73.41 0 0 1 83.94 114.17 Z M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z" clip-rule="evenodd"/>
+    </clipPath>
+    <linearGradient id="diaTopGrad" gradientUnits="userSpaceOnUse" x1="255.73" y1="233.97" x2="254.31" y2="148.72">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.366" stop-color="#171717"/>
+      <stop offset="0.711" stop-color="#2B2B2B"/>
+      <stop offset="1" stop-color="#3A3A3A"/>
+    </linearGradient>
+    <linearGradient id="diaBotGrad" gradientUnits="userSpaceOnUse" x1="255" y1="373.00" x2="255" y2="298.99">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.5" stop-color="#121212"/>
+      <stop offset="1" stop-color="#2C2C2C"/>
+    </linearGradient>
+    <radialGradient id="diaBotRadial" gradientUnits="userSpaceOnUse" cx="256.90" cy="285.00" r="80.93" gradientTransform="translate(256.90 285.00) scale(1 0.9521) translate(-256.90 -285.00)">
+        <stop offset="0.00" stop-color="#3A3A3A" stop-opacity="0.864"/>
+        <stop offset="0.35" stop-color="#3A3A3A" stop-opacity="0.711"/>
+        <stop offset="0.65" stop-color="#3A3A3A" stop-opacity="0.379"/>
+        <stop offset="0.85" stop-color="#3A3A3A" stop-opacity="0.126"/>
+        <stop offset="1.00" stop-color="#3A3A3A" stop-opacity="0.000"/>
+    </radialGradient>
+    <radialGradient id="halftoneGlow" gradientUnits="userSpaceOnUse" cx="255" cy="260.5" r="72" gradientTransform="translate(255 260.5) scale(1 0.36) translate(-255 -260.5)">
+      <stop offset="0" stop-color="#F5B800" stop-opacity="0.44"/>
+      <stop offset="0.45" stop-color="#F5B800" stop-opacity="0.28"/>
+      <stop offset="0.78" stop-color="#F9CA24" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#FFE04D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halftoneDots" gradientUnits="userSpaceOnUse" cx="255" cy="259" r="87.5" gradientTransform="translate(255 259) scale(1 0.33) translate(-255 -259)">
+      <stop offset="0" stop-color="#F5B800"/>
+      <stop offset="0.55" stop-color="#F9C619"/>
+      <stop offset="1" stop-color="#FFE04D"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Artwork aligned to the 512x512 pixel-center grid (+0.5 offset from contour index space) -->
+  <g transform="translate(0.5 0.5)">
+  <!-- Outer rounded hexagon ring: dark bottom-left to light top-right -->
+  <path d="M 219.60 36.49 A 69.85 69.85 0 0 1 289.02 36.49 L 428.23 116.21 A 66.35 66.35 0 0 1 461.61 173.79 L 461.61 332.41 A 69.59 69.59 0 0 1 426.60 392.79 L 283.04 475.01 A 57.80 57.80 0 0 1 225.59 475.01 L 86.43 395.32 A 78.34 78.34 0 0 1 47.01 327.33 L 47.01 177.88 A 73.41 73.41 0 0 1 83.94 114.17 Z M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z" fill="url(#hexBase)" fill-rule="evenodd"/>
+
+  <!-- Glossy cream bevel highlight on the right cut -->
+  <g clip-path="url(#hexRingClip)">
+    <path d="M 385 240.79 L 475 185.85 L 475 430 L 385 430 Z" fill="url(#hexGloss)"/>
+  </g>
+
+  <!-- Central golden halftone: soft radial glow + fading dot lattice -->
+  <ellipse cx="255" cy="260.5" rx="74" ry="27.5" fill="url(#halftoneGlow)"/>
+  <g fill="url(#halftoneDots)">
+    
+<circle cx="172.29" cy="252.87" r="1.17" fill-opacity="0.117"/>    <circle cx="171.88" cy="262.35" r="1.23" fill-opacity="0.163"/>    <circle cx="180.49" cy="248.64" r="1.37" fill-opacity="0.296"/>    <circle cx="180.20" cy="258.07" r="1.61" fill-opacity="0.534"/>    <circle cx="180.32" cy="267.61" r="1.45" fill-opacity="0.384"/>    <circle cx="188.62" cy="243.62" r="1.35" fill-opacity="0.273"/>    <circle cx="188.75" cy="253.09" r="1.84" fill-opacity="0.579"/>    <circle cx="188.53" cy="262.34" r="1.89" fill-opacity="0.589"/>    <circle cx="188.62" cy="271.61" r="1.54" fill-opacity="0.483"/>    <circle cx="196.68" cy="239.45" r="1.23" fill-opacity="0.166"/>    <circle cx="196.52" cy="249.10" r="1.94" fill-opacity="0.598"/>    <circle cx="196.63" cy="258.05" r="2.16" fill-opacity="0.649"/>    <circle cx="196.51" cy="267.29" r="2.00" fill-opacity="0.613"/>    <circle cx="196.66" cy="275.97" r="1.48" fill-opacity="0.429"/>    <circle cx="204.85" cy="244.14" r="1.87" fill-opacity="0.585"/>    <circle cx="204.96" cy="253.27" r="2.31" fill-opacity="0.693"/>    <circle cx="204.92" cy="262.39" r="2.36" fill-opacity="0.710"/>    <circle cx="204.83" cy="271.55" r="2.02" fill-opacity="0.616"/>    <circle cx="204.93" cy="280.89" r="1.23" fill-opacity="0.160"/>    <circle cx="213.20" cy="239.66" r="1.69" fill-opacity="0.552"/>    <circle cx="213.15" cy="249.20" r="2.35" fill-opacity="0.706"/>    <circle cx="213.13" cy="258.13" r="2.61" fill-opacity="0.790"/>    <circle cx="213.23" cy="267.19" r="2.43" fill-opacity="0.731"/>    <circle cx="213.14" cy="275.89" r="1.91" fill-opacity="0.593"/>    <circle cx="221.58" cy="235.25" r="1.41" fill-opacity="0.336"/>    <circle cx="221.52" cy="244.35" r="2.22" fill-opacity="0.667"/>    <circle cx="221.48" cy="253.73" r="2.73" fill-opacity="0.831"/>    <circle cx="221.38" cy="262.78" r="2.77" fill-opacity="0.845"/>    <circle cx="221.55" cy="271.70" r="2.36" fill-opacity="0.708"/>    <circle cx="221.42" cy="280.69" r="1.62" fill-opacity="0.538"/>    <circle cx="229.65" cy="239.92" r="2.00" fill-opacity="0.612"/>    <circle cx="229.54" cy="249.19" r="2.67" fill-opacity="0.811"/>    <circle cx="229.58" cy="258.43" r="2.93" fill-opacity="0.874"/>    <circle cx="229.60" cy="267.89" r="2.73" fill-opacity="0.830"/>    <circle cx="229.58" cy="276.85" r="2.10" fill-opacity="0.636"/>    <circle cx="237.90" cy="235.13" r="1.59" fill-opacity="0.527"/>    <circle cx="237.98" cy="244.51" r="2.46" fill-opacity="0.740"/>    <circle cx="237.93" cy="253.72" r="2.93" fill-opacity="0.879"/>    <circle cx="237.84" cy="262.95" r="2.95" fill-opacity="0.886"/>    <circle cx="237.95" cy="272.55" r="2.53" fill-opacity="0.763"/>    <circle cx="237.85" cy="282.15" r="1.67" fill-opacity="0.549"/>    <circle cx="246.23" cy="240.64" r="2.20" fill-opacity="0.659"/>    <circle cx="246.14" cy="249.30" r="2.89" fill-opacity="0.860"/>    <circle cx="246.23" cy="258.30" r="3.01" fill-opacity="0.917"/>    <circle cx="246.18" cy="267.93" r="2.91" fill-opacity="0.866"/>    <circle cx="246.18" cy="277.23" r="2.21" fill-opacity="0.662"/>    <circle cx="246.46" cy="286.89" r="1.11" fill-opacity="0.072"/>    <circle cx="254.51" cy="244.29" r="2.53" fill-opacity="0.762"/>    <circle cx="254.47" cy="253.51" r="2.97" fill-opacity="0.897"/>    <circle cx="254.45" cy="262.87" r="2.99" fill-opacity="0.909"/>    <circle cx="254.60" cy="272.66" r="2.61" fill-opacity="0.790"/>    <circle cx="254.27" cy="282.33" r="1.73" fill-opacity="0.559"/>    <circle cx="262.44" cy="241.03" r="2.23" fill-opacity="0.670"/>    <circle cx="262.60" cy="249.20" r="2.89" fill-opacity="0.860"/>    <circle cx="262.73" cy="258.35" r="3.01" fill-opacity="0.919"/>    <circle cx="262.61" cy="267.80" r="2.91" fill-opacity="0.868"/>    <circle cx="262.75" cy="277.46" r="2.19" fill-opacity="0.658"/>    <circle cx="262.64" cy="286.79" r="1.13" fill-opacity="0.085"/>    <circle cx="270.30" cy="234.76" r="1.57" fill-opacity="0.510"/>    <circle cx="269.66" cy="244.54" r="2.49" fill-opacity="0.748"/>    <circle cx="270.98" cy="253.57" r="2.94" fill-opacity="0.881"/>    <circle cx="271.00" cy="263.04" r="2.95" fill-opacity="0.888"/>    <circle cx="271.08" cy="272.77" r="2.52" fill-opacity="0.761"/>    <circle cx="270.64" cy="282.34" r="1.66" fill-opacity="0.547"/>    <circle cx="278.52" cy="239.70" r="2.00" fill-opacity="0.613"/>    <circle cx="278.67" cy="249.43" r="2.72" fill-opacity="0.826"/>    <circle cx="278.30" cy="258.40" r="2.94" fill-opacity="0.880"/>    <circle cx="279.33" cy="268.43" r="2.72" fill-opacity="0.826"/>    <circle cx="279.33" cy="277.68" r="2.05" fill-opacity="0.623"/>    <circle cx="278.73" cy="286.16" r="1.07" fill-opacity="0.052"/>    <circle cx="286.74" cy="235.09" r="1.42" fill-opacity="0.347"/>    <circle cx="286.74" cy="244.29" r="2.25" fill-opacity="0.675"/>    <circle cx="286.78" cy="253.74" r="2.77" fill-opacity="0.844"/>    <circle cx="287.61" cy="264.16" r="2.76" fill-opacity="0.839"/>    <circle cx="287.34" cy="273.52" r="2.25" fill-opacity="0.676"/>    <circle cx="286.97" cy="281.13" r="1.60" fill-opacity="0.530"/>    <circle cx="295.21" cy="239.83" r="1.74" fill-opacity="0.561"/>    <circle cx="295.25" cy="249.32" r="2.40" fill-opacity="0.719"/>    <circle cx="295.04" cy="258.60" r="2.66" fill-opacity="0.806"/>    <circle cx="295.93" cy="266.59" r="2.48" fill-opacity="0.745"/>    <circle cx="295.79" cy="276.63" r="1.87" fill-opacity="0.585"/>    <circle cx="303.76" cy="235.26" r="1.02" fill-opacity="0.027"/>    <circle cx="303.77" cy="244.40" r="1.93" fill-opacity="0.596"/>    <circle cx="303.83" cy="253.84" r="2.36" fill-opacity="0.708"/>    <circle cx="304.10" cy="264.05" r="2.35" fill-opacity="0.707"/>    <circle cx="304.18" cy="270.47" r="2.10" fill-opacity="0.635"/>    <circle cx="304.04" cy="279.60" r="1.42" fill-opacity="0.345"/>    <circle cx="312.29" cy="239.66" r="1.29" fill-opacity="0.221"/>    <circle cx="312.04" cy="248.94" r="1.97" fill-opacity="0.605"/>    <circle cx="313.04" cy="257.87" r="2.16" fill-opacity="0.651"/>    <circle cx="312.78" cy="266.57" r="2.05" fill-opacity="0.623"/>    <circle cx="312.42" cy="275.11" r="1.57" fill-opacity="0.515"/>    <circle cx="320.30" cy="243.98" r="1.42" fill-opacity="0.349"/>    <circle cx="320.35" cy="253.17" r="1.87" fill-opacity="0.585"/>    <circle cx="320.54" cy="262.68" r="1.92" fill-opacity="0.594"/>    <circle cx="320.26" cy="271.43" r="1.58" fill-opacity="0.520"/>    <circle cx="328.83" cy="248.65" r="1.40" fill-opacity="0.327"/>    <circle cx="328.79" cy="258.09" r="1.65" fill-opacity="0.544"/>    <circle cx="328.77" cy="267.78" r="1.47" fill-opacity="0.415"/>    <circle cx="336.46" cy="252.81" r="1.23" fill-opacity="0.168"/>    <circle cx="337.29" cy="262.66" r="1.27" fill-opacity="0.195"/>
+  </g>
+
+  <!-- Top rounded diamond: charcoal top edge to black bottom edge -->
+  <path d="M 236.08 144.81 A 38.40 38.40 0 0 1 273.62 144.81 L 330.27 176.54 A 13.58 13.58 0 0 1 330.27 200.24 L 270.21 233.88 A 31.43 31.43 0 0 1 239.49 233.88 L 179.37 200.20 A 13.54 13.54 0 0 1 179.37 176.57 Z" fill="url(#diaTopGrad)"/>
+
+  <!-- Bottom notched diamond: vertical black gradient + soft central 3D lift -->
+  <path d="M 177.42 332.68 A 12.86 12.86 0 0 1 177.75 310.29 L 212.28 291.48 A 10.43 10.43 0 0 1 222.02 291.36 L 239.06 300.08 A 34.71 34.71 0 0 0 270.87 299.99 L 287.54 291.34 A 10.17 10.17 0 0 1 297.09 291.43 L 331.40 310.12 A 13.06 13.06 0 0 1 331.74 332.86 L 270.75 368.46 A 31.78 31.78 0 0 1 238.70 368.46 Z" fill="url(#diaBotGrad)"/>
+  <path d="M 177.42 332.68 A 12.86 12.86 0 0 1 177.75 310.29 L 212.28 291.48 A 10.43 10.43 0 0 1 222.02 291.36 L 239.06 300.08 A 34.71 34.71 0 0 0 270.87 299.99 L 287.54 291.34 A 10.17 10.17 0 0 1 297.09 291.43 L 331.40 310.12 A 13.06 13.06 0 0 1 331.74 332.86 L 270.75 368.46 A 31.78 31.78 0 0 1 238.70 368.46 Z" fill="url(#diaBotRadial)"/>
+  </g>
+</svg>
