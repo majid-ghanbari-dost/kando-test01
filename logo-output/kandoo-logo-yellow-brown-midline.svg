@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
   <title id="title">Kandoo Logo — Yellow/Orange with Lighting-Synced Brown Inner Band, Black Outlines &amp; Notch-Overlapping Halftone</title>
-  <desc id="desc">Original yellow-to-orange hexagon ring with a 6.4px brown band flush on its inner wall that follows the background lighting oscillation (including the white-ward right-cut gloss), lighting-synced 5.6px black diamond outlines, and an extended halftone that covers the bottom diamond's inner V-notch edge.</desc>
+  <desc id="desc">Original yellow-to-orange hexagon ring with a 12.8px brown band flush on its inner wall that follows the background lighting oscillation (including the white-ward right-cut gloss), lighting-synced 5.6px black diamond outlines, and an extended halftone that covers the bottom diamond's inner V-notch edge.</desc>
   <defs>
     <linearGradient id="hexBase" gradientUnits="userSpaceOnUse" x1="58.99" y1="406.78" x2="452.01" y2="104.22">
       <stop offset="0.0" stop-color="#FE6802"/>
@@ -59,10 +59,10 @@
       <stop offset="0.65" stop-color="#FFFFF8" stop-opacity="0.55"/>
       <stop offset="1" stop-color="#FFFFF8" stop-opacity="0"/>
     </linearGradient>
-    <!-- Mask selecting ONLY the visible 6.4px brown band flush along the inner hexagon wall -->
+    <!-- Mask selecting ONLY the visible 12.8px brown band flush along the inner hexagon wall -->
     <mask id="brownInnerBandMask" maskUnits="userSpaceOnUse" x="-10" y="-10" width="532" height="532">
       <rect x="-10" y="-10" width="532" height="532" fill="#000000"/>
-      <path d="M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z Z" fill="none" stroke="#FFFFFF" stroke-width="12.8" stroke-linejoin="round"/>
+      <path d="M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z Z" fill="none" stroke="#FFFFFF" stroke-width="25.6" stroke-linejoin="round"/>
       <path d="M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z Z" fill="#000000"/>
     </mask>
 
@@ -314,9 +314,9 @@
       <path d="M 385 240.79 L 475 185.85 L 475 430 L 385 430 Z" fill="url(#hexGloss)"/>
     </g>
 
-    <!-- 2. Brown inner-wall band (6.4px, 2x): base diagonal oscillation + same white-ward right-cut gloss -->
+    <!-- 2. Brown inner-wall band (12.8px visible = 25.6px centered stroke with inner half masked out): base diagonal oscillation + same white-ward right-cut gloss -->
     <g mask="url(#brownInnerBandMask)">
-      <path d="M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z Z" fill="none" stroke="url(#brownBandGrad)" stroke-width="12.8" stroke-linejoin="round"/>
+      <path d="M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z Z" fill="none" stroke="url(#brownBandGrad)" stroke-width="25.6" stroke-linejoin="round"/>
       <path d="M 385 240.79 L 475 185.85 L 475 430 L 385 430 Z" fill="url(#brownGloss)"/>
     </g>
 
