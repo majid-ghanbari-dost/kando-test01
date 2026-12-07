@@ -1,0 +1,345 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Kandoo Logo — Yellow/Orange with Lighting-Synced Brown Inner Band, Black Outlines &amp; Notch-Overlapping Halftone</title>
+  <desc id="desc">Original yellow-to-orange hexagon ring with a 12.8px brown band flush on its inner wall that follows the background lighting oscillation (including the white-ward right-cut gloss), lighting-synced 5.6px black diamond outlines, and an extended halftone that covers the bottom diamond's inner V-notch edge.</desc>
+  <defs>
+    <linearGradient id="hexBase" gradientUnits="userSpaceOnUse" x1="58.99" y1="406.78" x2="452.01" y2="104.22">
+      <stop offset="0.0" stop-color="#FE6802"/>
+      <stop offset="0.22" stop-color="#FE8002"/>
+      <stop offset="0.48" stop-color="#FE9B02"/>
+      <stop offset="0.74" stop-color="#FEB700"/>
+      <stop offset="1.0" stop-color="#FDD720"/>
+    </linearGradient>
+    <linearGradient id="hexGloss" gradientUnits="userSpaceOnUse" x1="432.33" y1="206.34" x2="439.21" y2="312.23">
+      <stop offset="0" stop-color="#FFFFF8" stop-opacity="0.817"/>
+      <stop offset="0.5" stop-color="#FFFFF8" stop-opacity="0.420"/>
+      <stop offset="1" stop-color="#FFFFF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="hexRingClip">
+      <path d="M 219.60 36.49 A 69.85 69.85 0 0 1 289.02 36.49 L 428.23 116.21 A 66.35 66.35 0 0 1 461.61 173.79 L 461.61 332.41 A 69.59 69.59 0 0 1 426.60 392.79 L 283.04 475.01 A 57.80 57.80 0 0 1 225.59 475.01 L 86.43 395.32 A 78.34 78.34 0 0 1 47.01 327.33 L 47.01 177.88 A 73.41 73.41 0 0 1 83.94 114.17 Z M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z" clip-rule="evenodd"/>
+    </clipPath>
+    <linearGradient id="diaTopGrad" gradientUnits="userSpaceOnUse" x1="254.85" y1="142.00" x2="254.85" y2="234.00">
+      <stop offset="0.0" stop-color="#FED416"/>
+      <stop offset="0.25" stop-color="#FDBA00"/>
+      <stop offset="0.5" stop-color="#FE9C02"/>
+      <stop offset="0.75" stop-color="#FB7C00"/>
+      <stop offset="1.0" stop-color="#F96000"/>
+    </linearGradient>
+    <linearGradient id="diaBotGrad" gradientUnits="userSpaceOnUse" x1="254.85" y1="292.00" x2="254.85" y2="372.00">
+      <stop offset="0" stop-color="#F9BB00"/>
+      <stop offset="0.5" stop-color="#FF8001"/>
+      <stop offset="1" stop-color="#FD6301"/>
+    </linearGradient>
+    <radialGradient id="diaBotRadial" gradientUnits="userSpaceOnUse" cx="256.75" cy="295.07" r="77.57" gradientTransform="translate(256.75 295.07) scale(1 0.8411) translate(-256.75 -295.07)">
+        <stop offset="0.00" stop-color="#FCDC01" stop-opacity="0.617"/>
+        <stop offset="0.25" stop-color="#FCDC01" stop-opacity="0.560"/>
+        <stop offset="0.50" stop-color="#FCDC01" stop-opacity="0.400"/>
+        <stop offset="0.70" stop-color="#FCDC01" stop-opacity="0.225"/>
+        <stop offset="0.85" stop-color="#FCDC01" stop-opacity="0.090"/>
+        <stop offset="1.00" stop-color="#FCDC01" stop-opacity="0.000"/>
+    </radialGradient>
+    <radialGradient id="halftoneGlow" gradientUnits="userSpaceOnUse" cx="255" cy="265.5" r="72" gradientTransform="translate(255 265.5) scale(1 0.46) translate(-255 -265.5)">
+      <stop offset="0" stop-color="#A47300" stop-opacity="0.528"/>
+      <stop offset="0.45" stop-color="#A47300" stop-opacity="0.348"/>
+      <stop offset="0.78" stop-color="#A47300" stop-opacity="0.150"/>
+      <stop offset="1" stop-color="#A47300" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Brown inner-wall band base oscillation: follows the exact same diagonal lighting axis & stops as hexBase -->
+    <linearGradient id="brownBandGrad" gradientUnits="userSpaceOnUse" x1="58.99" y1="406.78" x2="452.01" y2="104.22">
+      <stop offset="0" stop-color="#3A1B07"/>
+      <stop offset="0.22" stop-color="#4B250C"/>
+      <stop offset="0.48" stop-color="#683A15"/>
+      <stop offset="0.74" stop-color="#845024"/>
+      <stop offset="1" stop-color="#9A6432"/>
+    </linearGradient>
+    <!-- Same right-cut white-ward gloss as background, tuned so brown shifts toward white/cream in sync with yellow -->
+    <linearGradient id="brownGloss" gradientUnits="userSpaceOnUse" x1="432.33" y1="206.34" x2="439.21" y2="312.23">
+      <stop offset="0" stop-color="#FFFFF8" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#FFFFF8" stop-opacity="0.94"/>
+      <stop offset="0.65" stop-color="#FFFFF8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFF8" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Mask selecting ONLY the visible 12.8px brown band flush along the inner hexagon wall -->
+    <mask id="brownInnerBandMask" maskUnits="userSpaceOnUse" x="-10" y="-10" width="532" height="532">
+      <rect x="-10" y="-10" width="532" height="532" fill="#000000"/>
+      <path d="M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z Z" fill="none" stroke="#FFFFFF" stroke-width="25.6" stroke-linejoin="round"/>
+      <path d="M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z Z" fill="#000000"/>
+    </mask>
+
+    <!-- Background-following diagonal sheen for diamond fills (same lighting axis as hexagon) -->
+    <linearGradient id="diaBgSheen" gradientUnits="userSpaceOnUse" x1="58.99" y1="406.78" x2="452.01" y2="104.22">
+      <stop offset="0" stop-color="#E85A00" stop-opacity="0.045"/>
+      <stop offset="0.5" stop-color="#FFE680" stop-opacity="0.015"/>
+      <stop offset="1" stop-color="#FFF8D6" stop-opacity="0.065"/>
+    </linearGradient>
+    <!-- Black diamond outlines following the background lighting oscillation (deep black in dark zones -> lifted warm black in lit zones) -->
+    <linearGradient id="diaOutlineGrad" gradientUnits="userSpaceOnUse" x1="58.99" y1="406.78" x2="452.01" y2="104.22">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.45" stop-color="#0C0A08"/>
+      <stop offset="0.75" stop-color="#1C1610"/>
+      <stop offset="1" stop-color="#2A2118"/>
+    </linearGradient>
+
+    <!-- Bottom diamond clips & feathered notch mask: dissolve black outline along inner V-notch so halftone hides it -->
+    <!-- Horizontal feather for the V-notch wedge: 0% erase at shoulder tips (x<=221 / x>=289), 100% erase along inner V edge (x=227..283) -->
+    <linearGradient id="notchWedgeFeather" gradientUnits="userSpaceOnUse" x1="218" y1="0" x2="292" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.045" stop-color="#000000"/>
+      <stop offset="0.955" stop-color="#000000"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <mask id="botOutlineNotchMask" maskUnits="userSpaceOnUse" x="140" y="270" width="230" height="130">
+      <rect x="140" y="270" width="230" height="130" fill="#FFFFFF"/>
+      <path d="M 217 290.2 L 239.06 295.88 A 34.71 34.71 0 0 0 270.87 295.79 L 293 290.1 L 293 320 L 217 320 Z" fill="url(#notchWedgeFeather)"/>
+    </mask>
+
+    <!-- Unified halftone dot gradient: single seamless pass across gap -> notch -> bottom diamond,
+         following the underlying yellow -> orange color oscillation without any clipped boundary seam -->
+    <linearGradient id="halftoneDotsUnified" gradientUnits="userSpaceOnUse" x1="255" y1="232" x2="255" y2="332">
+      <stop offset="0" stop-color="#D9BE82"/>
+      <stop offset="0.27" stop-color="#E8AC04"/>
+      <stop offset="0.60" stop-color="#D89A04"/>
+      <stop offset="0.76" stop-color="#C88600"/>
+      <stop offset="1" stop-color="#B26A00"/>
+    </linearGradient>
+    <!-- Exclude top diamond (fill + 5.6px stroke) so its black outline stays 100% crisp -->
+    <mask id="outsideTopDiamondMask" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect x="0" y="0" width="512" height="512" fill="#FFFFFF"/>
+      <path d="M 236.08 144.81 A 38.40 38.40 0 0 1 273.62 144.81 L 330.27 176.54 A 13.58 13.58 0 0 1 330.27 200.24 L 270.21 233.88 A 31.43 31.43 0 0 1 239.49 233.88 L 179.37 200.20 A 13.54 13.54 0 0 1 179.37 176.57 Z" fill="#000000" stroke="#000000" stroke-width="5.8" stroke-linejoin="round"/>
+    </mask>
+    <radialGradient id="notchBridgeGlow" gradientUnits="userSpaceOnUse" cx="255" cy="303" r="56" gradientTransform="translate(255 303) scale(1 0.40) translate(-255 -303)">
+      <stop offset="0" stop-color="#E5A000" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#EBAE12" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#F5C030" stop-opacity="0"/>
+    </radialGradient>
+    <g id="halftoneDotsGroup">
+        <circle cx="270.30" cy="234.76" r="1.57" fill-opacity="0.433"/>
+        <circle cx="237.90" cy="235.13" r="1.59" fill-opacity="0.448"/>
+        <circle cx="286.74" cy="235.09" r="1.42" fill-opacity="0.295"/>
+        <circle cx="221.58" cy="235.25" r="1.41" fill-opacity="0.286"/>
+        <circle cx="303.76" cy="235.26" r="1.02" fill-opacity="0.023"/>
+        <circle cx="196.68" cy="239.45" r="1.23" fill-opacity="0.141"/>
+        <circle cx="213.20" cy="239.66" r="1.69" fill-opacity="0.469"/>
+        <circle cx="278.52" cy="239.70" r="2.00" fill-opacity="0.521"/>
+        <circle cx="312.29" cy="239.66" r="1.29" fill-opacity="0.188"/>
+        <circle cx="295.21" cy="239.83" r="1.74" fill-opacity="0.477"/>
+        <circle cx="229.65" cy="239.92" r="2.00" fill-opacity="0.520"/>
+        <circle cx="246.23" cy="240.64" r="2.20" fill-opacity="0.560"/>
+        <circle cx="262.44" cy="241.03" r="2.23" fill-opacity="0.570"/>
+        <circle cx="188.62" cy="243.62" r="1.35" fill-opacity="0.232"/>
+        <circle cx="320.30" cy="243.98" r="1.42" fill-opacity="0.297"/>
+        <circle cx="204.85" cy="244.14" r="1.87" fill-opacity="0.497"/>
+        <circle cx="254.51" cy="244.29" r="2.53" fill-opacity="0.648"/>
+        <circle cx="286.74" cy="244.29" r="2.25" fill-opacity="0.574"/>
+        <circle cx="221.52" cy="244.35" r="2.22" fill-opacity="0.567"/>
+        <circle cx="303.77" cy="244.40" r="1.93" fill-opacity="0.507"/>
+        <circle cx="237.98" cy="244.51" r="2.46" fill-opacity="0.629"/>
+        <circle cx="269.66" cy="244.54" r="2.49" fill-opacity="0.636"/>
+        <circle cx="180.49" cy="248.64" r="1.37" fill-opacity="0.252"/>
+        <circle cx="328.83" cy="248.65" r="1.40" fill-opacity="0.278"/>
+        <circle cx="312.04" cy="248.94" r="1.97" fill-opacity="0.514"/>
+        <circle cx="196.52" cy="249.10" r="1.94" fill-opacity="0.508"/>
+        <circle cx="213.15" cy="249.20" r="2.35" fill-opacity="0.600"/>
+        <circle cx="229.54" cy="249.19" r="2.67" fill-opacity="0.689"/>
+        <circle cx="262.60" cy="249.20" r="2.89" fill-opacity="0.731"/>
+        <circle cx="246.14" cy="249.30" r="2.89" fill-opacity="0.731"/>
+        <circle cx="295.25" cy="249.32" r="2.40" fill-opacity="0.611"/>
+        <circle cx="278.67" cy="249.43" r="2.72" fill-opacity="0.702"/>
+        <circle cx="336.46" cy="252.81" r="1.23" fill-opacity="0.143"/>
+        <circle cx="172.29" cy="252.87" r="1.17" fill-opacity="0.099"/>
+        <circle cx="188.75" cy="253.09" r="1.84" fill-opacity="0.492"/>
+        <circle cx="320.35" cy="253.17" r="1.87" fill-opacity="0.497"/>
+        <circle cx="204.96" cy="253.27" r="2.31" fill-opacity="0.589"/>
+        <circle cx="254.47" cy="253.51" r="2.97" fill-opacity="0.762"/>
+        <circle cx="270.98" cy="253.57" r="2.94" fill-opacity="0.749"/>
+        <circle cx="221.48" cy="253.73" r="2.73" fill-opacity="0.706"/>
+        <circle cx="237.93" cy="253.72" r="2.93" fill-opacity="0.747"/>
+        <circle cx="286.78" cy="253.74" r="2.77" fill-opacity="0.717"/>
+        <circle cx="303.83" cy="253.84" r="2.36" fill-opacity="0.602"/>
+        <circle cx="313.04" cy="257.87" r="2.16" fill-opacity="0.553"/>
+        <circle cx="196.63" cy="258.05" r="2.16" fill-opacity="0.552"/>
+        <circle cx="180.20" cy="258.07" r="1.61" fill-opacity="0.454"/>
+        <circle cx="213.13" cy="258.13" r="2.61" fill-opacity="0.671"/>
+        <circle cx="328.79" cy="258.09" r="1.65" fill-opacity="0.462"/>
+        <circle cx="246.23" cy="258.30" r="3.01" fill-opacity="0.779"/>
+        <circle cx="229.58" cy="258.43" r="2.93" fill-opacity="0.743"/>
+        <circle cx="262.73" cy="258.35" r="3.01" fill-opacity="0.781"/>
+        <circle cx="278.30" cy="258.40" r="2.94" fill-opacity="0.748"/>
+        <circle cx="295.04" cy="258.60" r="2.66" fill-opacity="0.685"/>
+        <circle cx="188.53" cy="262.34" r="1.89" fill-opacity="0.501"/>
+        <circle cx="171.88" cy="262.35" r="1.23" fill-opacity="0.139"/>
+        <circle cx="204.92" cy="262.39" r="2.36" fill-opacity="0.604"/>
+        <circle cx="320.54" cy="262.68" r="1.92" fill-opacity="0.505"/>
+        <circle cx="337.29" cy="262.66" r="1.27" fill-opacity="0.166"/>
+        <circle cx="221.38" cy="262.78" r="2.77" fill-opacity="0.718"/>
+        <circle cx="254.45" cy="262.87" r="2.99" fill-opacity="0.773"/>
+        <circle cx="237.84" cy="262.95" r="2.95" fill-opacity="0.753"/>
+        <circle cx="271.00" cy="263.04" r="2.95" fill-opacity="0.755"/>
+        <circle cx="304.10" cy="264.05" r="2.35" fill-opacity="0.601"/>
+        <circle cx="287.61" cy="264.16" r="2.76" fill-opacity="0.713"/>
+        <circle cx="295.93" cy="266.59" r="2.48" fill-opacity="0.633"/>
+        <circle cx="312.78" cy="266.57" r="2.05" fill-opacity="0.529"/>
+        <circle cx="213.23" cy="267.19" r="2.43" fill-opacity="0.621"/>
+        <circle cx="196.51" cy="267.29" r="2.00" fill-opacity="0.521"/>
+        <circle cx="180.32" cy="267.61" r="1.45" fill-opacity="0.326"/>
+        <circle cx="262.61" cy="267.80" r="2.91" fill-opacity="0.738"/>
+        <circle cx="328.77" cy="267.78" r="1.47" fill-opacity="0.353"/>
+        <circle cx="229.60" cy="267.89" r="2.73" fill-opacity="0.706"/>
+        <circle cx="246.18" cy="267.93" r="2.91" fill-opacity="0.736"/>
+        <circle cx="279.33" cy="268.43" r="2.72" fill-opacity="0.702"/>
+        <circle cx="304.18" cy="270.47" r="2.10" fill-opacity="0.540"/>
+        <circle cx="320.26" cy="271.43" r="1.58" fill-opacity="0.442"/>
+        <circle cx="188.62" cy="271.61" r="1.54" fill-opacity="0.410"/>
+        <circle cx="204.83" cy="271.55" r="2.02" fill-opacity="0.524"/>
+        <circle cx="221.55" cy="271.70" r="2.36" fill-opacity="0.602"/>
+        <circle cx="237.95" cy="272.55" r="2.53" fill-opacity="0.648"/>
+        <circle cx="254.60" cy="272.66" r="2.61" fill-opacity="0.671"/>
+        <circle cx="271.08" cy="272.77" r="2.52" fill-opacity="0.647"/>
+        <circle cx="287.34" cy="273.52" r="2.25" fill-opacity="0.575"/>
+        <circle cx="312.42" cy="275.11" r="1.57" fill-opacity="0.438"/>
+        <circle cx="213.14" cy="275.89" r="1.91" fill-opacity="0.504"/>
+        <circle cx="196.66" cy="275.97" r="1.48" fill-opacity="0.365"/>
+        <circle cx="295.79" cy="276.63" r="1.87" fill-opacity="0.497"/>
+        <circle cx="229.58" cy="276.85" r="2.10" fill-opacity="0.541"/>
+        <circle cx="246.18" cy="277.23" r="2.21" fill-opacity="0.563"/>
+        <circle cx="262.75" cy="277.46" r="2.19" fill-opacity="0.559"/>
+        <circle cx="279.33" cy="277.68" r="2.05" fill-opacity="0.529"/>
+        <circle cx="171.96" cy="281.18" r="0.88" fill-opacity="0.120"/>
+        <circle cx="188.45" cy="281.18" r="1.42" fill-opacity="0.263"/>
+        <circle cx="204.93" cy="281.18" r="1.81" fill-opacity="0.392"/>
+        <circle cx="221.42" cy="281.18" r="2.07" fill-opacity="0.492"/>
+        <circle cx="237.90" cy="281.18" r="2.23" fill-opacity="0.556"/>
+        <circle cx="254.39" cy="281.18" r="2.29" fill-opacity="0.578"/>
+        <circle cx="270.87" cy="281.18" r="2.24" fill-opacity="0.559"/>
+        <circle cx="287.36" cy="281.18" r="2.09" fill-opacity="0.499"/>
+        <circle cx="303.84" cy="281.18" r="1.83" fill-opacity="0.401"/>
+        <circle cx="320.33" cy="281.18" r="1.45" fill-opacity="0.274"/>
+        <circle cx="336.81" cy="281.18" r="0.92" fill-opacity="0.131"/>
+        <circle cx="180.20" cy="285.93" r="1.19" fill-opacity="0.197"/>
+        <circle cx="196.69" cy="285.93" r="1.65" fill-opacity="0.340"/>
+        <circle cx="213.17" cy="285.93" r="1.98" fill-opacity="0.458"/>
+        <circle cx="229.66" cy="285.93" r="2.20" fill-opacity="0.543"/>
+        <circle cx="246.14" cy="285.93" r="2.31" fill-opacity="0.587"/>
+        <circle cx="262.63" cy="285.93" r="2.31" fill-opacity="0.589"/>
+        <circle cx="279.11" cy="285.93" r="2.21" fill-opacity="0.548"/>
+        <circle cx="295.60" cy="285.93" r="2.00" fill-opacity="0.466"/>
+        <circle cx="312.09" cy="285.93" r="1.68" fill-opacity="0.349"/>
+        <circle cx="328.57" cy="285.93" r="1.23" fill-opacity="0.208"/>
+        <circle cx="171.96" cy="290.40" r="0.92" fill-opacity="0.130"/>
+        <circle cx="188.45" cy="290.40" r="1.48" fill-opacity="0.285"/>
+        <circle cx="204.93" cy="290.40" r="1.89" fill-opacity="0.424"/>
+        <circle cx="221.42" cy="290.40" r="2.17" fill-opacity="0.533"/>
+        <circle cx="237.90" cy="290.40" r="2.34" fill-opacity="0.601"/>
+        <circle cx="254.39" cy="290.40" r="2.40" fill-opacity="0.626"/>
+        <circle cx="270.87" cy="290.40" r="2.35" fill-opacity="0.604"/>
+        <circle cx="287.36" cy="290.40" r="2.19" fill-opacity="0.539"/>
+        <circle cx="303.84" cy="290.40" r="1.92" fill-opacity="0.434"/>
+        <circle cx="320.33" cy="290.40" r="1.52" fill-opacity="0.296"/>
+        <circle cx="336.81" cy="290.40" r="0.97" fill-opacity="0.141"/>
+        <circle cx="180.20" cy="295.14" r="1.20" fill-opacity="0.202"/>
+        <circle cx="196.69" cy="295.14" r="1.68" fill-opacity="0.348"/>
+        <circle cx="213.17" cy="295.14" r="2.01" fill-opacity="0.469"/>
+        <circle cx="229.66" cy="295.14" r="2.23" fill-opacity="0.556"/>
+        <circle cx="246.14" cy="295.14" r="2.34" fill-opacity="0.602"/>
+        <circle cx="262.63" cy="295.14" r="2.35" fill-opacity="0.603"/>
+        <circle cx="279.11" cy="295.14" r="2.24" fill-opacity="0.561"/>
+        <circle cx="295.60" cy="295.14" r="2.03" fill-opacity="0.477"/>
+        <circle cx="312.09" cy="295.14" r="1.71" fill-opacity="0.358"/>
+        <circle cx="328.57" cy="295.14" r="1.24" fill-opacity="0.213"/>
+        <circle cx="171.96" cy="299.61" r="0.86" fill-opacity="0.117"/>
+        <circle cx="188.45" cy="299.61" r="1.40" fill-opacity="0.258"/>
+        <circle cx="204.93" cy="299.61" r="1.78" fill-opacity="0.384"/>
+        <circle cx="221.42" cy="299.61" r="2.05" fill-opacity="0.482"/>
+        <circle cx="237.90" cy="299.61" r="2.20" fill-opacity="0.544"/>
+        <circle cx="254.39" cy="299.61" r="2.26" fill-opacity="0.566"/>
+        <circle cx="270.87" cy="299.61" r="2.21" fill-opacity="0.547"/>
+        <circle cx="287.36" cy="299.61" r="2.06" fill-opacity="0.488"/>
+        <circle cx="303.84" cy="299.61" r="1.80" fill-opacity="0.392"/>
+        <circle cx="320.33" cy="299.61" r="1.43" fill-opacity="0.268"/>
+        <circle cx="336.81" cy="299.61" r="0.91" fill-opacity="0.128"/>
+        <circle cx="180.20" cy="304.35" r="1.08" fill-opacity="0.168"/>
+        <circle cx="196.69" cy="304.35" r="1.50" fill-opacity="0.289"/>
+        <circle cx="213.17" cy="304.35" r="1.80" fill-opacity="0.391"/>
+        <circle cx="229.66" cy="304.35" r="2.00" fill-opacity="0.463"/>
+        <circle cx="246.14" cy="304.35" r="2.09" fill-opacity="0.501"/>
+        <circle cx="262.63" cy="304.35" r="2.10" fill-opacity="0.502"/>
+        <circle cx="279.11" cy="304.35" r="2.01" fill-opacity="0.467"/>
+        <circle cx="295.60" cy="304.35" r="1.82" fill-opacity="0.397"/>
+        <circle cx="312.09" cy="304.35" r="1.53" fill-opacity="0.298"/>
+        <circle cx="328.57" cy="304.35" r="1.11" fill-opacity="0.177"/>
+        <circle cx="188.45" cy="308.83" r="1.19" fill-opacity="0.198"/>
+        <circle cx="204.93" cy="308.83" r="1.52" fill-opacity="0.295"/>
+        <circle cx="221.42" cy="308.83" r="1.74" fill-opacity="0.370"/>
+        <circle cx="237.90" cy="308.83" r="1.87" fill-opacity="0.418"/>
+        <circle cx="254.39" cy="308.83" r="1.92" fill-opacity="0.435"/>
+        <circle cx="270.87" cy="308.83" r="1.88" fill-opacity="0.420"/>
+        <circle cx="287.36" cy="308.83" r="1.75" fill-opacity="0.375"/>
+        <circle cx="303.84" cy="308.83" r="1.54" fill-opacity="0.301"/>
+        <circle cx="320.33" cy="308.83" r="1.22" fill-opacity="0.206"/>
+        <circle cx="336.81" cy="308.83" r="0.78" fill-opacity="0.098"/>
+        <circle cx="180.20" cy="313.57" r="0.86" fill-opacity="0.116"/>
+        <circle cx="196.69" cy="313.57" r="1.20" fill-opacity="0.200"/>
+        <circle cx="213.17" cy="313.57" r="1.44" fill-opacity="0.270"/>
+        <circle cx="229.66" cy="313.57" r="1.59" fill-opacity="0.320"/>
+        <circle cx="246.14" cy="313.57" r="1.67" fill-opacity="0.346"/>
+        <circle cx="262.63" cy="313.57" r="1.68" fill-opacity="0.347"/>
+        <circle cx="279.11" cy="313.57" r="1.60" fill-opacity="0.323"/>
+        <circle cx="295.60" cy="313.57" r="1.45" fill-opacity="0.275"/>
+        <circle cx="312.09" cy="313.57" r="1.22" fill-opacity="0.206"/>
+        <circle cx="328.57" cy="313.57" r="0.89" fill-opacity="0.123"/>
+        <circle cx="188.45" cy="318.04" r="0.88" fill-opacity="0.120"/>
+        <circle cx="204.93" cy="318.04" r="1.12" fill-opacity="0.179"/>
+        <circle cx="221.42" cy="318.04" r="1.29" fill-opacity="0.225"/>
+        <circle cx="237.90" cy="318.04" r="1.38" fill-opacity="0.254"/>
+        <circle cx="254.39" cy="318.04" r="1.42" fill-opacity="0.264"/>
+        <circle cx="270.87" cy="318.04" r="1.39" fill-opacity="0.255"/>
+        <circle cx="287.36" cy="318.04" r="1.30" fill-opacity="0.228"/>
+        <circle cx="303.84" cy="318.04" r="1.13" fill-opacity="0.183"/>
+        <circle cx="320.33" cy="318.04" r="0.90" fill-opacity="0.125"/>
+        <circle cx="196.69" cy="322.78" r="0.77" fill-opacity="0.097"/>
+        <circle cx="213.17" cy="322.78" r="0.92" fill-opacity="0.130"/>
+        <circle cx="229.66" cy="322.78" r="1.02" fill-opacity="0.154"/>
+        <circle cx="246.14" cy="322.78" r="1.07" fill-opacity="0.167"/>
+        <circle cx="262.63" cy="322.78" r="1.07" fill-opacity="0.167"/>
+        <circle cx="279.11" cy="322.78" r="1.03" fill-opacity="0.156"/>
+        <circle cx="295.60" cy="322.78" r="0.93" fill-opacity="0.132"/>
+        <circle cx="312.09" cy="322.78" r="0.78" fill-opacity="0.099"/>
+    </g>
+  </defs>
+
+  <g transform="translate(0.5 0.5)">
+    <!-- 1. Original yellow-to-orange hexagon ring (non-uniform: deep orange -> bright yellow -> white-ward right cut) -->
+    <path d="M 219.60 36.49 A 69.85 69.85 0 0 1 289.02 36.49 L 428.23 116.21 A 66.35 66.35 0 0 1 461.61 173.79 L 461.61 332.41 A 69.59 69.59 0 0 1 426.60 392.79 L 283.04 475.01 A 57.80 57.80 0 0 1 225.59 475.01 L 86.43 395.32 A 78.34 78.34 0 0 1 47.01 327.33 L 47.01 177.88 A 73.41 73.41 0 0 1 83.94 114.17 Z M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z" fill="url(#hexBase)" fill-rule="evenodd"/>
+    <g clip-path="url(#hexRingClip)">
+      <path d="M 385 240.79 L 475 185.85 L 475 430 L 385 430 Z" fill="url(#hexGloss)"/>
+    </g>
+
+    <!-- 2. Brown inner-wall band (12.8px visible = 25.6px centered stroke with inner half masked out): base diagonal oscillation + same white-ward right-cut gloss -->
+    <g mask="url(#brownInnerBandMask)">
+      <path d="M 224.77 108.30 A 58.08 58.08 0 0 1 284.58 108.30 L 379.30 165.19 A 25.11 25.11 0 0 1 391.48 186.71 L 391.48 321.82 A 26.51 26.51 0 0 1 378.62 344.55 L 280.25 403.63 A 49.66 49.66 0 0 1 229.11 403.63 L 131.52 345.02 A 28.11 28.11 0 0 1 117.88 320.91 L 117.88 187.73 A 26.91 26.91 0 0 1 130.93 164.66 Z Z" fill="none" stroke="url(#brownBandGrad)" stroke-width="25.6" stroke-linejoin="round"/>
+      <path d="M 385 240.79 L 475 185.85 L 475 430 L 385 430 Z" fill="url(#brownGloss)"/>
+    </g>
+
+    <!-- 3. Top diamond: original vertical gradient + subtle background-synced diagonal sheen + lighting-synced 5.6px outline -->
+    <path d="M 236.08 144.81 A 38.40 38.40 0 0 1 273.62 144.81 L 330.27 176.54 A 13.58 13.58 0 0 1 330.27 200.24 L 270.21 233.88 A 31.43 31.43 0 0 1 239.49 233.88 L 179.37 200.20 A 13.54 13.54 0 0 1 179.37 176.57 Z" fill="url(#diaTopGrad)"/>
+    <path d="M 236.08 144.81 A 38.40 38.40 0 0 1 273.62 144.81 L 330.27 176.54 A 13.58 13.58 0 0 1 330.27 200.24 L 270.21 233.88 A 31.43 31.43 0 0 1 239.49 233.88 L 179.37 200.20 A 13.54 13.54 0 0 1 179.37 176.57 Z" fill="url(#diaBgSheen)"/>
+    <path d="M 236.08 144.81 A 38.40 38.40 0 0 1 273.62 144.81 L 330.27 176.54 A 13.58 13.58 0 0 1 330.27 200.24 L 270.21 233.88 A 31.43 31.43 0 0 1 239.49 233.88 L 179.37 200.20 A 13.54 13.54 0 0 1 179.37 176.57 Z" fill="none" stroke="url(#diaOutlineGrad)" stroke-width="5.6" stroke-linejoin="round"/>
+
+    <!-- 4. Bottom diamond: original vertical gradient + 3D lift + background-synced sheen -->
+    <path d="M 177.42 332.68 A 12.86 12.86 0 0 1 177.75 310.29 L 212.28 291.48 A 10.43 10.43 0 0 1 222.02 291.36 L 239.06 300.08 A 34.71 34.71 0 0 0 270.87 299.99 L 287.54 291.34 A 10.17 10.17 0 0 1 297.09 291.43 L 331.40 310.12 A 13.06 13.06 0 0 1 331.74 332.86 L 270.75 368.46 A 31.78 31.78 0 0 1 238.70 368.46 Z" fill="url(#diaBotGrad)"/>
+    <path d="M 177.42 332.68 A 12.86 12.86 0 0 1 177.75 310.29 L 212.28 291.48 A 10.43 10.43 0 0 1 222.02 291.36 L 239.06 300.08 A 34.71 34.71 0 0 0 270.87 299.99 L 287.54 291.34 A 10.17 10.17 0 0 1 297.09 291.43 L 331.40 310.12 A 13.06 13.06 0 0 1 331.74 332.86 L 270.75 368.46 A 31.78 31.78 0 0 1 238.70 368.46 Z" fill="url(#diaBotRadial)"/>
+    <path d="M 177.42 332.68 A 12.86 12.86 0 0 1 177.75 310.29 L 212.28 291.48 A 10.43 10.43 0 0 1 222.02 291.36 L 239.06 300.08 A 34.71 34.71 0 0 0 270.87 299.99 L 287.54 291.34 A 10.17 10.17 0 0 1 297.09 291.43 L 331.40 310.12 A 13.06 13.06 0 0 1 331.74 332.86 L 270.75 368.46 A 31.78 31.78 0 0 1 238.70 368.46 Z" fill="url(#diaBgSheen)"/>
+    <!-- Outer/side/bottom black outline kept crisp; inner V-notch edge feathered out so halftone covers it -->
+    <g mask="url(#botOutlineNotchMask)">
+      <path d="M 177.42 332.68 A 12.86 12.86 0 0 1 177.75 310.29 L 212.28 291.48 A 10.43 10.43 0 0 1 222.02 291.36 L 239.06 300.08 A 34.71 34.71 0 0 0 270.87 299.99 L 287.54 291.34 A 10.17 10.17 0 0 1 297.09 291.43 L 331.40 310.12 A 13.06 13.06 0 0 1 331.74 332.86 L 270.75 368.46 A 31.78 31.78 0 0 1 238.70 368.46 Z" fill="none" stroke="url(#diaOutlineGrad)" stroke-width="5.6" stroke-linejoin="round"/>
+    </g>
+
+    <!-- 5. Extended halftone drawn in ONE seamless pass OVER the bottom diamond's dissolved inner V-notch edge;
+            masked only away from the top diamond so the top diamond outline stays fully crisp -->
+    <g mask="url(#outsideTopDiamondMask)">
+      <ellipse cx="255" cy="266.5" rx="74" ry="35.0" fill="url(#halftoneGlow)"/>
+      <ellipse cx="255" cy="303" rx="56" ry="22.4" fill="url(#notchBridgeGlow)"/>
+      <use href="#halftoneDotsGroup" fill="url(#halftoneDotsUnified)"/>
+    </g>
+  </g>
+</svg>
