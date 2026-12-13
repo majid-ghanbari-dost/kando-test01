@@ -6,16 +6,18 @@
 |------|-------|
 | `villa-bbq-pavilion-front.jpg` | باربیکیوی مسقف در جهت اصلی؛ گریل، هود، بار با صندلی و میز غذاخوری رو به دوربین |
 | `villa-bbq-pavilion-back.jpg` | همان باربیکیو ۱۸۰ درجه چرخیده؛ کل سازه از پشت دیده می‌شود (گریل و بار رو به ویلاها) |
+| `villa-takht-iranian.jpg` | نسخهٔ نهایی: در آلاچیق سمت چپ، میز و صندلی حذف و دو تخت سنتی ایرانی با پشتی، قالی و تشکچه جایگزین شده |
 
 ## دانلود
 
 ### لینک مستقیم (باز کردن و Save image as)
 - https://raw.githubusercontent.com/majid-ghanbari-dost/kando-test01/arena/9843b740-kando-test01/renders/villa-bbq-pavilion-back.jpg
 - https://raw.githubusercontent.com/majid-ghanbari-dost/kando-test01/arena/9843b740-kando-test01/renders/villa-bbq-pavilion-front.jpg
+- https://raw.githubusercontent.com/majid-ghanbari-dost/kando-test01/arena/9843b740-kando-test01/renders/villa-takht-iranian.jpg
 
 ### دانلود با خط فرمان
 ```bash
-curl -LO https://raw.githubusercontent.com/majid-ghanbari-dost/kando-test01/arena/9843b740-kando-test01/renders/villa-bbq-pavilion-back.jpg
+curl -LO https://raw.githubusercontent.com/majid-ghanbari-dost/kando-test01/arena/9843b740-kando-test01/renders/villa-takht-iranian.jpg
 ```
 
 این فایل‌ها روی شاخهٔ `arena/9843b740-kando-test01` کامیت و پوش شده‌اند، پس با کلیک روی دکمهٔ Download در GitHub هم ذخیره می‌شوند.
